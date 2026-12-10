@@ -1,0 +1,8 @@
+{
+  "rule": "Deploy the black-box family (random_forest or xgboost) with the highest mean 5-fold CV ROC-AUC on the training data; ROC-AUC is threshold-free and suits the 22% positive rate. Logistic regression is the interpretable baseline and is not eligible for deployment (the assignment requires a black-box model).",
+  "selected": "random_forest",
+  "selected_before_test_evaluation": true,
+  "cv_auc_gain_over_logistic_regression": 0.06229597793241315,
+  "runner_up": "xgboost",
+  "cv_auc_gap_to_runner_up": 0.0005184779619334945
+}

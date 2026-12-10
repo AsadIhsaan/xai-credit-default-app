@@ -1,0 +1,25 @@
+{
+  "explained_output": "predict_proba[:, 1] = probability of default (positive class), probability scale",
+  "threshold": 0.5,
+  "lime": {
+    "discretize_continuous": false,
+    "sample_around_instance": true,
+    "kernel_width": "0.75*sqrt(22) = 3.5178 (package default)",
+    "num_samples": 5000,
+    "default_seed": 0,
+    "surrogate": "Ridge(alpha=1), lime default",
+    "categorical_features": [
+      "EDUCATION",
+      "MARRIAGE"
+    ]
+  },
+  "shap": {
+    "explainer": "TreeExplainer",
+    "feature_perturbation": "interventional",
+    "model_output": "probability",
+    "one_hot_aggregation": "sum of encoded-column SHAP values per original feature"
+  },
+  "background_size_lime": 2000,
+  "background_size_shap": 100,
+  "background_source": "random training rows (seed 42); first 100 used for SHAP"
+}

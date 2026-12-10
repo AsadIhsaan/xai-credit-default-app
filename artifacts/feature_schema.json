@@ -1,0 +1,284 @@
+{
+  "features": [
+    "LIMIT_BAL",
+    "EDUCATION",
+    "MARRIAGE",
+    "AGE",
+    "PAY_1",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6"
+  ],
+  "categorical": [
+    "EDUCATION",
+    "MARRIAGE"
+  ],
+  "target": "default",
+  "positive_class": {
+    "index": 1,
+    "meaning": "default next month"
+  },
+  "pretty_names": {
+    "LIMIT_BAL": "Credit limit",
+    "EDUCATION": "Education",
+    "MARRIAGE": "Marital status",
+    "AGE": "Age",
+    "PAY_1": "Repayment status (Sep)",
+    "PAY_2": "Repayment status (Aug)",
+    "PAY_3": "Repayment status (Jul)",
+    "PAY_4": "Repayment status (Jun)",
+    "PAY_5": "Repayment status (May)",
+    "PAY_6": "Repayment status (Apr)",
+    "BILL_AMT1": "Bill amount (Sep)",
+    "BILL_AMT2": "Bill amount (Aug)",
+    "BILL_AMT3": "Bill amount (Jul)",
+    "BILL_AMT4": "Bill amount (Jun)",
+    "BILL_AMT5": "Bill amount (May)",
+    "BILL_AMT6": "Bill amount (Apr)",
+    "PAY_AMT1": "Amount paid (Sep)",
+    "PAY_AMT2": "Amount paid (Aug)",
+    "PAY_AMT3": "Amount paid (Jul)",
+    "PAY_AMT4": "Amount paid (Jun)",
+    "PAY_AMT5": "Amount paid (May)",
+    "PAY_AMT6": "Amount paid (Apr)"
+  },
+  "education_labels": {
+    "1": "Graduate school",
+    "2": "University",
+    "3": "High school",
+    "4": "Other"
+  },
+  "marriage_labels": {
+    "1": "Married",
+    "2": "Single",
+    "3": "Other"
+  },
+  "pay_status_labels": {
+    "-2": "No credit used",
+    "-1": "Paid in full",
+    "0": "Revolving (minimum paid)",
+    "1": "1 month late",
+    "2": "2 months late",
+    "3": "3 months late",
+    "4": "4 months late",
+    "5": "5 months late",
+    "6": "6 months late",
+    "7": "7 months late",
+    "8": "8+ months late"
+  },
+  "hard_bounds": {
+    "LIMIT_BAL": [
+      1000,
+      10000000
+    ],
+    "AGE": [
+      18,
+      100
+    ],
+    "PAY_1": [
+      -2,
+      8
+    ],
+    "PAY_2": [
+      -2,
+      8
+    ],
+    "PAY_3": [
+      -2,
+      8
+    ],
+    "PAY_4": [
+      -2,
+      8
+    ],
+    "PAY_5": [
+      -2,
+      8
+    ],
+    "PAY_6": [
+      -2,
+      8
+    ],
+    "BILL_AMT1": [
+      -1000000,
+      10000000
+    ],
+    "BILL_AMT2": [
+      -1000000,
+      10000000
+    ],
+    "BILL_AMT3": [
+      -1000000,
+      10000000
+    ],
+    "BILL_AMT4": [
+      -1000000,
+      10000000
+    ],
+    "BILL_AMT5": [
+      -1000000,
+      10000000
+    ],
+    "BILL_AMT6": [
+      -1000000,
+      10000000
+    ],
+    "PAY_AMT1": [
+      0,
+      10000000
+    ],
+    "PAY_AMT2": [
+      0,
+      10000000
+    ],
+    "PAY_AMT3": [
+      0,
+      10000000
+    ],
+    "PAY_AMT4": [
+      0,
+      10000000
+    ],
+    "PAY_AMT5": [
+      0,
+      10000000
+    ],
+    "PAY_AMT6": [
+      0,
+      10000000
+    ]
+  },
+  "train_range": {
+    "LIMIT_BAL": [
+      10000,
+      1000000
+    ],
+    "EDUCATION": [
+      1,
+      4
+    ],
+    "MARRIAGE": [
+      1,
+      3
+    ],
+    "AGE": [
+      21,
+      75
+    ],
+    "PAY_1": [
+      -2,
+      8
+    ],
+    "PAY_2": [
+      -2,
+      7
+    ],
+    "PAY_3": [
+      -2,
+      8
+    ],
+    "PAY_4": [
+      -2,
+      8
+    ],
+    "PAY_5": [
+      -2,
+      8
+    ],
+    "PAY_6": [
+      -2,
+      8
+    ],
+    "BILL_AMT1": [
+      -165580,
+      964511
+    ],
+    "BILL_AMT2": [
+      -69777,
+      983931
+    ],
+    "BILL_AMT3": [
+      -157264,
+      1664089
+    ],
+    "BILL_AMT4": [
+      -81334,
+      891586
+    ],
+    "BILL_AMT5": [
+      -61372,
+      927171
+    ],
+    "BILL_AMT6": [
+      -339603,
+      961664
+    ],
+    "PAY_AMT1": [
+      0,
+      873552
+    ],
+    "PAY_AMT2": [
+      0,
+      1684259
+    ],
+    "PAY_AMT3": [
+      0,
+      896040
+    ],
+    "PAY_AMT4": [
+      0,
+      621000
+    ],
+    "PAY_AMT5": [
+      0,
+      417990
+    ],
+    "PAY_AMT6": [
+      0,
+      528666
+    ]
+  },
+  "train_median": {
+    "LIMIT_BAL": 140000.0,
+    "EDUCATION": 2.0,
+    "MARRIAGE": 2.0,
+    "AGE": 34.0,
+    "PAY_1": 0.0,
+    "PAY_2": 0.0,
+    "PAY_3": 0.0,
+    "PAY_4": 0.0,
+    "PAY_5": 0.0,
+    "PAY_6": 0.0,
+    "BILL_AMT1": 22587.0,
+    "BILL_AMT2": 21545.0,
+    "BILL_AMT3": 20266.5,
+    "BILL_AMT4": 19194.0,
+    "BILL_AMT5": 18219.5,
+    "BILL_AMT6": 17135.0,
+    "PAY_AMT1": 2100.0,
+    "PAY_AMT2": 2010.0,
+    "PAY_AMT3": 1815.5,
+    "PAY_AMT4": 1500.0,
+    "PAY_AMT5": 1500.0,
+    "PAY_AMT6": 1500.0
+  },
+  "dataset": {
+    "name": "Default of Credit Card Clients (UCI id 350)",
+    "url": "https://archive.ics.uci.edu/static/public/350/default+of+credit+card+clients.zip",
+    "license": "CC BY 4.0"
+  }
+}

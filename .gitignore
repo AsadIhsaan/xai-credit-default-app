@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/*
+!data/raw/.gitkeep
+.streamlit/secrets.toml
+.pytest_cache/
+results/*_log.txt
+
+# files that may sit next to the project but are not part of it
+*.zip
+Project 2 - MLOps and ExplainableML.pdf

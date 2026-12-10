@@ -1,0 +1,3 @@
+group,n,actual_default_rate,mean_predicted_prob,predicted_positive_rate,true_positive_rate,false_positive_rate,roc_auc
+male,2332,0.244,0.2315,0.1278,0.3427,0.0584,0.7498
+female,3661,0.2068,0.2147,0.1101,0.3593,0.0451,0.7902

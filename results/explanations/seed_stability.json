@@ -1,0 +1,181 @@
+{
+  "row_id": 25807,
+  "x": {
+    "LIMIT_BAL": 60000,
+    "EDUCATION": 2,
+    "MARRIAGE": 1,
+    "AGE": 32,
+    "PAY_1": 1,
+    "PAY_2": 2,
+    "PAY_3": 0,
+    "PAY_4": 0,
+    "PAY_5": 0,
+    "PAY_6": 0,
+    "BILL_AMT1": 61291,
+    "BILL_AMT2": 57946,
+    "BILL_AMT3": 59534,
+    "BILL_AMT4": 60615,
+    "BILL_AMT5": 30592,
+    "BILL_AMT6": 28656,
+    "PAY_AMT1": 0,
+    "PAY_AMT2": 3120,
+    "PAY_AMT3": 3050,
+    "PAY_AMT4": 1136,
+    "PAY_AMT5": 1200,
+    "PAY_AMT6": 1206
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "runs": [
+    {
+      "seed": 0,
+      "r2": 0.6185871288271974,
+      "surrogate_pred": 0.4032019703970685,
+      "model_pred": 0.31719690368538334,
+      "top3": [
+        "PAY_1",
+        "PAY_2",
+        "PAY_AMT2"
+      ],
+      "top3_signs": [
+        "+",
+        "+",
+        "-"
+      ]
+    },
+    {
+      "seed": 1,
+      "r2": 0.6232533160652513,
+      "surrogate_pred": 0.40483871630730384,
+      "model_pred": 0.31719690368538334,
+      "top3": [
+        "PAY_1",
+        "PAY_2",
+        "PAY_3"
+      ],
+      "top3_signs": [
+        "+",
+        "+",
+        "+"
+      ]
+    },
+    {
+      "seed": 2,
+      "r2": 0.6205316797915081,
+      "surrogate_pred": 0.40424625546787657,
+      "model_pred": 0.31719690368538334,
+      "top3": [
+        "PAY_1",
+        "PAY_2",
+        "PAY_3"
+      ],
+      "top3_signs": [
+        "+",
+        "+",
+        "+"
+      ]
+    },
+    {
+      "seed": 3,
+      "r2": 0.6282748094767422,
+      "surrogate_pred": 0.4072891231469912,
+      "model_pred": 0.31719690368538334,
+      "top3": [
+        "PAY_1",
+        "PAY_2",
+        "PAY_3"
+      ],
+      "top3_signs": [
+        "+",
+        "+",
+        "+"
+      ]
+    },
+    {
+      "seed": 4,
+      "r2": 0.6222510656679462,
+      "surrogate_pred": 0.403642434040702,
+      "model_pred": 0.31719690368538334,
+      "top3": [
+        "PAY_1",
+        "PAY_2",
+        "PAY_3"
+      ],
+      "top3_signs": [
+        "+",
+        "+",
+        "+"
+      ]
+    }
+  ],
+  "feature_stats": {
+    "PAY_1": {
+      "times_in_top3": 5,
+      "mean": 0.09221338736708598,
+      "sd": 0.0010340740864821733,
+      "cv_abs": 0.011213925830158459,
+      "sign_changes": false,
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "PAY_2": {
+      "times_in_top3": 5,
+      "mean": 0.032355930753921056,
+      "sd": 0.0016125155371667877,
+      "cv_abs": 0.049836784156529784,
+      "sign_changes": false,
+      "ranks": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "PAY_3": {
+      "times_in_top3": 4,
+      "mean": 0.01671910694008718,
+      "sd": 0.0011744327643186418,
+      "cv_abs": 0.07024494600861246,
+      "sign_changes": false,
+      "ranks": [
+        4,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "PAY_AMT2": {
+      "times_in_top3": 1,
+      "mean": -0.01516301874526622,
+      "sd": 0.0007939651723361614,
+      "cv_abs": 0.052361946237389656,
+      "sign_changes": false,
+      "ranks": [
+        3,
+        4,
+        4,
+        5,
+        5
+      ]
+    }
+  },
+  "distinct_top3_sets": 2,
+  "distinct_top3_orderings": 2,
+  "shap_top3_same_row": [
+    "PAY_2",
+    "PAY_AMT1",
+    "LIMIT_BAL"
+  ]
+}

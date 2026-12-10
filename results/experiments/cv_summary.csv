@@ -1,0 +1,4 @@
+model,n_configs,best_params,cv_roc_auc_mean,cv_roc_auc_std,cv_pr_auc_mean,cv_log_loss_mean,cv_f1_mean,cv_bal_acc_mean,train_roc_auc_mean,search_seconds
+logistic_regression,4,"{""model__C"": 10.0}",0.7242281327450517,0.010906081146152954,0.5027742294596997,0.4658041462048275,0.35771409882129407,0.6056457405430378,0.727590317160751,2.2
+random_forest,18,"{""model__max_depth"": null, ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 20}",0.7865241106774649,0.007685463618791959,0.5611429930043734,0.4259317561111405,0.4717403891519063,0.6564771538375933,0.8894832320056002,551.1
+xgboost,16,"{""model__learning_rate"": 0.03, ""model__max_depth"": 5, ""model__n_estimators"": 200, ""model__subsample"": 0.8}",0.7860056327155314,0.008194976859798858,0.5620010211504445,0.42554320096969606,0.4750704825736759,0.658232086485288,0.8379432585743978,35.5

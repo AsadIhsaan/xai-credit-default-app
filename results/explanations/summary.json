@@ -1,0 +1,164 @@
+{
+  "primary_30": {
+    "n": 30,
+    "lime_r2": {
+      "mean": 0.49414193856724287,
+      "median": 0.4847650093780754,
+      "std": 0.08042783417913374,
+      "min": 0.238549765653286,
+      "max": 0.6185871288271974,
+      "n_defined": 30
+    },
+    "lime_abs_gap_at_x": {
+      "mean": 0.0932977037627618,
+      "median": 0.08989565196422111,
+      "std": 0.053233976384208306,
+      "min": 0.016751053447143005,
+      "max": 0.19313901754836965,
+      "n_defined": 30
+    },
+    "shap_abs_error": {
+      "mean": 3.1633105688118797e-09,
+      "median": 2.272777684803051e-09,
+      "std": 2.89453931484772e-09,
+      "min": 9.130615707952927e-11,
+      "max": 1.2176330166369098e-08,
+      "n_defined": 30
+    },
+    "top3_agreement": {
+      "mean": 0.35555555555555557,
+      "median": 0.3333333333333333,
+      "std": 0.23049726909450688,
+      "min": 0.0,
+      "max": 0.6666666666666666,
+      "n_defined": 30
+    },
+    "directional_agreement": {
+      "mean": 0.3125,
+      "median": 0.0,
+      "std": 0.4376940563413236,
+      "min": 0.0,
+      "max": 1.0,
+      "n_defined": 24
+    },
+    "seconds": {
+      "mean": 0.3813508907953898,
+      "median": 0.38157761096954346,
+      "std": 0.033778697844840784,
+      "min": 0.315903902053833,
+      "max": 0.4499964714050293,
+      "n_defined": 30
+    },
+    "directional_undefined_count": 6,
+    "top3_agreement_counts": {
+      "0.00": 6,
+      "0.33": 16,
+      "0.67": 8
+    },
+    "lime_r2_below_0.5": 19,
+    "lime_r2_0.5_to_0.7": 11,
+    "lime_r2_at_least_0.7": 0,
+    "max_lime_surrogate_check_diff": 5.551115123125783e-17,
+    "share_predicted_default": 0.1,
+    "share_actual_default": 0.23333333333333334,
+    "most_frequent_top3_lime": {
+      "PAY_1": 19,
+      "PAY_AMT1": 18,
+      "PAY_2": 13,
+      "PAY_AMT2": 12,
+      "LIMIT_BAL": 12,
+      "BILL_AMT1": 4
+    },
+    "most_frequent_top3_shap": {
+      "PAY_1": 23,
+      "LIMIT_BAL": 15,
+      "PAY_AMT1": 13,
+      "BILL_AMT1": 9,
+      "PAY_2": 6,
+      "PAY_AMT3": 6
+    }
+  },
+  "all_50": {
+    "n": 50,
+    "lime_r2": {
+      "mean": 0.4907721927732445,
+      "median": 0.48170377948838,
+      "std": 0.07513348213020024,
+      "min": 0.238549765653286,
+      "max": 0.6185871288271974,
+      "n_defined": 50
+    },
+    "lime_abs_gap_at_x": {
+      "mean": 0.09977695560420091,
+      "median": 0.09924621448501618,
+      "std": 0.05741066337508269,
+      "min": 0.010251674319133708,
+      "max": 0.20263233241240577,
+      "n_defined": 50
+    },
+    "shap_abs_error": {
+      "mean": 3.1663133176831894e-09,
+      "median": 2.0609781520297688e-09,
+      "std": 3.076418844447247e-09,
+      "min": 5.3972992741790904e-11,
+      "max": 1.243090308467032e-08,
+      "n_defined": 50
+    },
+    "top3_agreement": {
+      "mean": 0.37999999999999995,
+      "median": 0.3333333333333333,
+      "std": 0.22345463250762035,
+      "min": 0.0,
+      "max": 1.0,
+      "n_defined": 50
+    },
+    "directional_agreement": {
+      "mean": 0.3023255813953488,
+      "median": 0.0,
+      "std": 0.43833471234240257,
+      "min": 0.0,
+      "max": 1.0,
+      "n_defined": 43
+    },
+    "seconds": {
+      "mean": 0.3813808965682983,
+      "median": 0.3827251195907593,
+      "std": 0.033148788986658136,
+      "min": 0.315903902053833,
+      "max": 0.45366692543029785,
+      "n_defined": 50
+    },
+    "directional_undefined_count": 7,
+    "top3_agreement_counts": {
+      "0.00": 7,
+      "0.33": 30,
+      "0.67": 12,
+      "1.00": 1
+    },
+    "lime_r2_below_0.5": 33,
+    "lime_r2_0.5_to_0.7": 17,
+    "lime_r2_at_least_0.7": 0,
+    "max_lime_surrogate_check_diff": 1.1102230246251565e-16,
+    "share_predicted_default": 0.14,
+    "share_actual_default": 0.2,
+    "most_frequent_top3_lime": {
+      "PAY_1": 32,
+      "PAY_AMT1": 30,
+      "PAY_2": 23,
+      "PAY_AMT2": 18,
+      "LIMIT_BAL": 18,
+      "BILL_AMT1": 7
+    },
+    "most_frequent_top3_shap": {
+      "PAY_1": 41,
+      "LIMIT_BAL": 26,
+      "PAY_AMT1": 20,
+      "BILL_AMT1": 17,
+      "PAY_AMT3": 11,
+      "PAY_2": 9
+    }
+  },
+  "eval_seed": 2026,
+  "lime_seed": 0,
+  "note": "The 30 primary observations are the first 30 of the 50 (included in the 50)."
+}

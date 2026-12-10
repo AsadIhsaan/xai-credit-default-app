@@ -1,0 +1,9 @@
+{
+  "model": "logistic_regression_pay_status_onehot",
+  "best_params": {
+    "model__C": 0.1
+  },
+  "cv_roc_auc_mean": 0.7692324450015349,
+  "cv_roc_auc_std": 0.008624709632187859,
+  "note": "training-data CV only; test set not used; not a deployment candidate"
+}
