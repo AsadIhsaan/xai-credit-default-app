@@ -3,7 +3,7 @@
 Machine Learning, Project 2. A model predicts whether a credit-card customer will **default next month**. For every
 prediction, the app shows explanations from **LIME** and **SHAP**, diagnostics for each, and how far the two agree.
 
-- **Live app:** _add the Streamlit Community Cloud URL after deploying (see "Deploy")_
+- **Live app:** https://xai-credit-default.streamlit.app  ·  **Repository:** https://github.com/AsadIhsaan/xai-credit-default-app
 - **Report:** [`reports/REPORT.md`](reports/REPORT.md) · **Viva guide:** [`reports/VIVA_GUIDE.md`](reports/VIVA_GUIDE.md) · **Scope map:** [`docs/scope_map.md`](docs/scope_map.md)
 
 ## Dataset

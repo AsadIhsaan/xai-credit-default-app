@@ -2,7 +2,7 @@
 
 **Course:** Machine Learning · **Due:** 11 December 2026, 11:55 PM
 **Team:** _[Member 1 name, ID]_ · _[Member 2 name, ID]_ · _[Member 3 name, ID]_
-**Live app:** _[paste Streamlit URL after deployment]_ · **GitHub:** _[paste repository URL]_
+**Live app:** https://xai-credit-default.streamlit.app · **GitHub:** https://github.com/AsadIhsaan/xai-credit-default-app
 
 > Every number in this report comes from a file under `results/`, produced by the scripts in `scripts/`. File names are
 > given in brackets so each figure can be checked.
@@ -348,14 +348,15 @@ GitHub repo ──► Streamlit Community Cloud (free) ──► streamlit_app.p
 | Random Forest's parallel averaging gives ~10⁻¹⁸ differences between identical runs | Tests compare with a 10⁻¹² tolerance |
 | Chart labels clipped; results appear below a long form | Wider chart margins and no clipping; a "Result ready ↓" toast |
 | Pickled scikit-learn models need the same library versions | Pinned versions; choose Python 3.13 on Streamlit Cloud |
-| _[Add any issue met during the real deployment]_ | |
+| Streamlit Cloud defaults to Python 3.14 | Set Python 3.13 under Advanced settings, matching the pickled artifacts |
+| The repository was created with its own README, so the first push needed a merge | The project README replaced it in the first project commit |
 
 ### 4.4 What was verified, and where
 
 Verified **locally**: all scripts run end to end; 11/11 tests pass; the app starts from the saved files only; the
 high-risk, borderline and low-risk examples run through prediction, both explanations and agreement; invalid input is
 blocked with the entries kept; the screenshots above come from that run.
-**Deployment:** _[to be completed after deploying: URL, date, the same example re-run online]_.
+**Deployment** (10 Dec 2026, Streamlit Community Cloud, Python 3.13, https://xai-credit-default.streamlit.app): the app built from the GitHub repo and started from the saved artifacts. The High-risk example re-run online gave exactly the local values: P(default) 0.7999, SHAP baseline 0.1829, reconstruction error 1.66 × 10⁻⁸, LIME R² 0.5634 (seed 0), top-3 agreement 2/3.
 
 ---
 

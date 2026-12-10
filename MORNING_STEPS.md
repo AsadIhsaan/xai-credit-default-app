@@ -1,3 +1,10 @@
+# Status (10 Dec, 18:20)
+
+Done: pushed to GitHub and deployed at https://xai-credit-default.streamlit.app (verified online).
+Still yours: team names, contributions and the AI-use declaration in `reports/REPORT.md` / `REPORT.docx` (sections 6 and 7).
+
+---
+
 # What's left for you (about 10–15 minutes)
 
 Everything is built, trained, evaluated and tested. Only publishing needs your accounts.
